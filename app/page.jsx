@@ -643,8 +643,8 @@ export default function Home() {
               },
               {
                 icon: <Code2 size={20} />,
-                title: '100+ Problems Solved — LeetCode (Java)',
-                desc: 'Consistent algorithmic practice covering Arrays, Hashing, Sliding Window, Two Pointers, and Binary Search.'
+                title: '100+ DSA Problems Solved — LeetCode (Java)',
+                desc: 'Solved 100+ DSA problems by my 1st year of college through consistent algorithmic practice covering Arrays, Hashing, Sliding Window, Two Pointers, and Binary Search.'
               }
             ].map((item, index) => (
               <motion.div
